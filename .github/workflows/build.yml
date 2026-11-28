@@ -1,3 +1,4 @@
+
 name: Build Geode Mod
 
 on:
@@ -8,11 +9,11 @@ on:
 
 jobs:
   build:
-    runs-on: windows-latest
+    runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
 
-      - name: Windows
+      - name: Build macOS Geode Mod
         uses: geode-sdk/build-geode-mod@main
         with:
           combine: true
